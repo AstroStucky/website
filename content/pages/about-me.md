@@ -1,6 +1,6 @@
 ---
 author: Thomas Stucky
-date: 2020-10-01 11:58
+date: 2026-12-01 23:00
 slug: about-me
 status: published
 title: About Me
@@ -10,11 +10,13 @@ title: About Me
   <link rel="stylesheet" href="{static}/styles/additional.css"/>
 </head>
 
+# Thomas Stucky
+
 <div class="verticalAlign">
   <img class="portrait" alt="A photo of me next to NASA's Astrobee robot." src="{static}/images/portrait-astrobee.jpg" />
   <span style="">
     <p>
-      Software engineer and freelance game developer living in Salt Lake City, Utah, with nearly 10 years of experience on projects that improve our robotic capabilities in space at <b>NASA Ames Research Center</b>. My career is spread across different focuses in space science, computer programming, and game development.
+      I am a software engineer and freelance game developer living in Portland, Oregon. I have 11 years of experience on projects that improve our robotic capabilities in space at _NASA Ames Research Center_. My career is spread across different focuses in space science, computer programming, and game development with my primary focus being game development as of late.
     </p>
   </span>
 </div>
@@ -25,7 +27,7 @@ Games are an entire universe of artistic expression that traditional board games
 
 ## Educational Outreach
 
-I have been intimately involved with the local Salt Lake Valley game development scene. Organized through the SLC Game Devs Discord server, I have delivered 3 in-person presentations on game development topics and 1 live demonstration about building a 3D game in Godot.
+At my previous home of Salt Lake City, Utah I was intimately involved with the local game Salt Lake valley game development community. Organized through the SLC Game Devs Discord server, I delivered 3 in-person presentations on game development topics and 1 live demonstration about building a 3D game in Godot.
 
 * Talk on procedural generation in games titled *Building Procedural Worlds*.
   * [Presentation Slides](https://docs.google.com/presentation/d/1Itx4PHA_7pdI-ffwtI94CBXSD8xiE8Y7bhvLkZYdlOQ/edit?usp=sharing)

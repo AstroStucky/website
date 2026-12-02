@@ -1,12 +1,11 @@
 ---
 author: Thomas Stucky
-date: 2024-04-02 13:36
+date: 2026-12-01 23:00
 slug: resume
 status: published
 title: Resume
 ...
 
----
 
 <div style="font-size:larger; text-align:center;">
   [Skills](#skills)   
@@ -28,7 +27,6 @@ title: Resume
   [Publications](#publications)
 </div>
 
----
 
 
 # Skills
@@ -36,13 +34,13 @@ title: Resume
 ## Computer Languages
 | **Language**    | **Experience Level** |
 | :---:           | :---:                | 
-| C++             | 10 years             |
-| GDScript        | 6 years              |   
+| C++             | 11 years             |
+| GDScript        | 7 years              |
 | Python          | 6 years              |
 | C#              | 1 year               |
 
 ## Software
-The majority of my game development has been in **Godot**, but I have also used **Unity** for game jams, and one 6 month long project. I daily drive **Linux** and have built up a strong familiarity with developing in it. **Git** and **GNU Debugger** are essential tools I use frequently. I have familiarity with the robotics middle-ware **ROS** and the dynamics and rendering engine **Gazebo**. As a solo developer of my own game projects, I am competent in **Aseprite** for sprite work and **Blender** for 3D modeling. 
+The majority of my game development has been in **Godot**, but I have also used **Unity** for game jams, and one 6 month long project. I daily drive **Linux** and have built up a strong familiarity with developing in it. **Git** and **GNU Debugger** are essential tools I leverage frequently. I have familiarity with the robotics middle-ware **ROS** and the dynamics and rendering engine **Gazebo**. As a solo developer of my own game projects, I am competent in **Aseprite** for sprite work and **Blender** for 3D modeling.
 
 ## Science and Engineering
 I specialize in **gameplay programming** and **technical art**. As both a gamer and solo game developer, I have studied and practiced **game design** all my life.  
@@ -51,7 +49,6 @@ I have developed simulations of physical interactions both from scratch and usin
 Through my years as a contractor with *NASA Ames Research Center*, I have worked alongside and developed solutions for autonomy engineers. I have an understanding of problems facing **autonomy** solutions and **fault-diagnostic, isolation, and recovery** systems in general.
 
 # Work Experience
-
 
 ## Freelance Godot Game Developer (self-employed)
 >May 2019 - Present  
