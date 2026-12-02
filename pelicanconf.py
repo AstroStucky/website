@@ -30,9 +30,17 @@ LINKS = [
     ("Itch.io", "http://starrynitegames.itch.io/"),
     ("LinkedIn", "http://linkedin.com/in/astrostucky/")
 ]
-MENUITEMS = [
-  ('Blog','/')
-]
+
+DISPLAY_HOME = False
+DISPLAY_PAGES_ON_MENU = True
+DISPLAY_CATEGORIES_ON_MENU = False
+
+# MENUITEMS = [
+#   ('Portfolio','/'),
+#   ('Resume','/pages/resume'),
+#   ('In the News', '/pages/in-the-news'),
+#   ('About Me', '/pages/about-me'),
+# ]
 
 ## TODO: add Mastodon icon to Graymill theme
 # Social widget
@@ -45,7 +53,6 @@ MENUITEMS = [
 
 # Appearance
 DEFAULT_PAGINATION = False
-DISPLAY_CATEGORIES_ON_MENU = False
 THEME = "./themes/blue-penguin"
 ## TODO: try true sometime
 TYPOGRIFY = False
